@@ -1,6 +1,6 @@
 cask "privategoat" do
-  version "0.6.9"
-  sha256 "d2bce58347d19cce928513d7aaa1b4840c229f36b3d48f1b13e3f3d43a24ff9b"
+  version "0.6.11"
+  sha256 "a8dfbcc51070d45e0521b71e7ae83fbd22f8f887df0479e311302dcd4ef9aebb"
 
   url "https://github.com/tomw1808/homebrew-privategoat/releases/download/v#{version}/PrivateGoat-#{version}.zip",
       verified: "github.com/tomw1808/homebrew-privategoat/"
